@@ -384,3 +384,14 @@ main section{scroll-margin-top:68px;}
 /* Face-centered portrait crops, consistent on mobile and desktop. */
 #families .person .portrait img, #families .person:first-child .portrait img, #families .person:last-child .portrait img {object-position:center; transform:none; object-fit:cover;}
 #families .person .portrait:hover img {transform:none;}
+
+#home.hero .hero-content > h1{font-size:clamp(28px,7.9vw,106px);}
+.couple-section .person h3{font-size:30px;}
+#families .person:first-child .portrait img{object-position:center;transform:scale(1.15);}
+#families .person:first-child .portrait:hover img{transform:scale(1.15);}
+@media(max-width:960px){
+  .couple-section .person h3{font-size:22.5px;}
+}
+@media(max-width:600px){
+  #home.hero .hero-content > h1{font-size:clamp(28px,7.9vw,45px);}
+}
