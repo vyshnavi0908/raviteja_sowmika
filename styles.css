@@ -213,7 +213,6 @@ main section{scroll-margin-top:68px;}
 #families .couple-content{filter:none;}
 #families .portrait{padding:0;border:2px solid rgba(226,189,103,.9);border-radius:50%;background:none;box-shadow:none;filter:none;overflow:hidden;}
 #families .portrait img{border-radius:50%;box-shadow:none;filter:none;transform:scale(1.25);}
-#families .person:first-child .portrait img{object-position:center 34%;}
 #families .person:last-child .portrait img{transform:scale(1.2);object-position:center 38%;}
 .gallery-bg{filter:brightness(.48) saturate(.82);}
 .gallery-section>.shade{background:rgba(10,3,2,.48);}
@@ -386,8 +385,6 @@ main section{scroll-margin-top:68px;}
 
 #home.hero .hero-content > h1{font-size:clamp(28px,7.9vw,106px);}
 .couple-section .person h3{font-size:30px;}
-#families .person:first-child .portrait img{object-position:center;transform:scale(1.15);}
-#families .person:first-child .portrait:hover img{transform:scale(1.15);}
 @media(max-width:960px){
   .couple-section .person h3{font-size:22.5px;}
 }
@@ -537,4 +534,13 @@ main section{scroll-margin-top:68px;}
   .invite-countdown div{
     min-width:40px;
   }
+}
+
+#families .person:last-child .portrait img{
+  object-position:center 38%;
+  transform-origin:center;
+  transform:translateY(-5%) scale(1.15);
+}
+#families .person:last-child .portrait:hover img{
+  transform:translateY(-5%) scale(1.22);
 }
